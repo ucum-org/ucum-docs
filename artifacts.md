@@ -21,6 +21,10 @@ This file is the UCUM Specification minus the unit tables, i.e. it contains the 
 
 This XML is designed for use by developers and other implementers. It contains only the prefixes and units of the specification.
 
+## release-N.N-diff.html
+
+This is a report of changes in the current release versus the previous release where N.N represents the current version number. It is intended for display in a modern web browser. We seek feedback on the utility of this new artifact.
+
 ## ucum-cs.units
 
 This is a simple text file containing each base unit and its definitional value. The file includes constants and prefixes with their corresponding values. The \"cs\" in the file name denotes these are the case-sensitive version of UCUM units.
